@@ -1,0 +1,6 @@
+{
+  "name": "ElderEase – Local Language Daily Care Assistant",
+  "description": "A simple, accessible daily care assistant in English, Telugu, and Hindi for managing medicine reminders, daily activities, and voice-assisted scheduling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
